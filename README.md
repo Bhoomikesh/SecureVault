@@ -1,8 +1,33 @@
-# SecureVault 🔐
+﻿# SecureVault 🔐
 
 **A modern full-stack cybersecurity platform combining password security, protected asset management, website DNS security checks, and AI-powered cybersecurity assistance.**
 
 SecureVault is a cybersecurity-focused web application built with React and Supabase. It provides a centralized dashboard with practical security utilities, AI assistance, and user-specific data protection.
+
+## 📸 Application Screenshots
+
+### Landing Page
+![SecureVault Landing Page](screenshots/1.png)
+
+### Dashboard
+![SecureVault Dashboard](screenshots/2.png)
+
+### Security Tools
+
+**Password Strength Checker**
+
+![Password Strength Checker](screenshots/3.1.png)
+
+**Password Generator**
+
+![Password Generator](screenshots/3.2.png)
+
+**Website Security Checker**
+
+![Website Security Checker](screenshots/3.3.png)
+
+### AI Security Assistant
+![SecureVault AI Assistant](screenshots/4.png)
 
 ## ✨ Features
 
