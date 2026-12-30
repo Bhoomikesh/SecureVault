@@ -1302,3 +1302,42 @@
     align-items: center;
   }
 }
+
+
+/* MOBILE HERO — SPLIT TEXT ALIGNMENT */
+
+@media (max-width: 650px) {
+  .hero-copy {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero h1 {
+    width: 100%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  .hero h1 > br {
+    display: none;
+  }
+
+  .hero h1 > .split-parent {
+    display: block !important;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center !important;
+    white-space: normal;
+    overflow-wrap: normal;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero h1 > .split-parent .split-char {
+    text-align: center;
+  }
+}
